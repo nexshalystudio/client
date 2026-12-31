@@ -1,31 +1,19 @@
-NEXSHALY STUDIO — CLIENT PREVIEW MANAGER
-=========================================
-Open index.html in a modern browser.
+NEXSHALY STUDIO — CLIENT PREVIEW DASHBOARD DEMO
+================================================
 
-NEW IN THIS VERSION
-- Attingal prospect tracker preloaded with 12 prospects supplied by the user.
-- One Hub Mobiles included as an additional demo client.
-- Separate website status, outreach status and demo status for each prospect.
-- Demo Created / Demo Pending labels and a live dashboard count.
-- Edit each prospect to update the phone, website status, outreach, demo link and notes.
-- Essentialz, iStore Attingal and One Hub Mobiles are marked Demo Created.
-- Essentialz is marked “No website listed”; all other imported prospects are “Unverified”.
-- Existing client preview pipeline remains available.
+Open index.html in a modern browser or visit the public GitHub Pages demo.
+
+This public page shows fictional sample records to demonstrate the dashboard layout. Its search, filters, status controls and add/edit forms work in the current browser only; it is not an authenticated client-management service and does not sync records to a server. Do not enter real client or personal information on the public demo.
 
 FEATURES
-- Add, edit, search and filter client preview records
-- Client decision statuses: Waiting, Interested, Paid / approved, Declined, Removed
-- Export records to JSON
-- Confirmation before decline, mark removed, and delete record
-- Responsive futuristic design
+- Add, edit, search and filter sample preview records
+- Track waiting, interested, approved, declined and removed states
+- Track demo creation status
+- Export browser records to JSON
+- Confirm before changing a client decision or deleting a record
 
 IMPORTANT
-- Records are stored in localStorage in this browser on this device only. No account, cloud sync, or backup.
-- Existing browser records are preserved; imported prospect records are added if missing.
-- The imported data reflects the user's supplied prospect list, not a fresh verification.
-- “No website listed” means no website was listed in the supplied tracker; it is not proof that no website exists.
-- Demo Created means a concept was prepared; it does not imply client approval or a live production website.
-- Marking a preview Removed changes only the tracker. It does NOT delete or unpublish a deployed website.
-- Don't store passwords, payment details or sensitive customer information.
-- This tool does not scrape Google or message business owners.
-- Verify public business facts and get permission where needed for logos/photos.
+- Records are stored in localStorage in this browser and on this device only.
+- Marking a preview removed changes only the dashboard. It does not unpublish or delete a GitHub Pages site.
+- Sample entries are fictional and include no client contact details.
+- Use a private, access-controlled system for real client information.
